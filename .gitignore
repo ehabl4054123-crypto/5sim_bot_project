@@ -1,0 +1,5 @@
+echo ".env" > .gitignore
+echo "database/bot_database.db" >> .gitignore
+echo "__pycache__/" >> .gitignore
+echo "logs/" >> .gitignore
+
